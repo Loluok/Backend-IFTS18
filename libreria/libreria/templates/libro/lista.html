@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Libros</title>
+</head>
+
+<body>
+
+  <h1>Libros</h1>
+  <ul>
+    {% for l in libros %}
+      <li>
+        <strong>{{ l.titulo }}</strong>
+        — {{ l.paginas }} págs
+        — {{ l.fecha_publicacion|date:"d/m/Y" }}
+        — {% if l.disponible %}Disponible{% else %}No disponible{% endif %}
+        <br>
+        <em>{{ l.descripcion }}</em>
+      </li>
+    {% empty %}
+      <li>No hay libros cargados.</li>
+    {% endfor %}
+  </ul>
+
+</body>
+
+</html>
