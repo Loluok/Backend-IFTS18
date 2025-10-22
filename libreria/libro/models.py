@@ -8,4 +8,4 @@ class Libro(models.Model):
     disponible = models.BooleanField(default=True)
 
     def __str__(self):
-        return self.titulo
+        return f"{self.titulo} {self.descripcion} {self.fecha_publicacion} {self.disponible}"

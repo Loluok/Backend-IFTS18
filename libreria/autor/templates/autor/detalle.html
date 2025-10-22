@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Autores</title>
+</head>
+<body>
+  <h1>Autores</h1>
+  <ul>
+    {% for a in autores %}
+      <li>
+        {{ a.apellido }}, {{ a.nombre }}
+      </li>
+    {% empty %}
+      <li>No hay autores cargados.</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

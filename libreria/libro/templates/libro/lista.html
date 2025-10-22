@@ -14,7 +14,6 @@
     {% for l in libros %}
       <li>
         <strong>{{ l.titulo }}</strong>
-        — {{ l.paginas }} págs
         — {{ l.fecha_publicacion|date:"d/m/Y" }}
         — {% if l.disponible %}Disponible{% else %}No disponible{% endif %}
         <br>
